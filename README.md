@@ -90,14 +90,66 @@ Converts multiple images into a target format (PNG/JPG).
 
 ---
 
+## 6. Unity Game Project
+
+**Folder:** unity-game/
+
+A complete Unity 3D game project demonstrating Technical Artist skills in game development and scripting.
+
+### Game Features
+
+- Player controller with WASD movement
+- Enemy AI with chase behavior
+- Dynamic enemy spawning system
+- Collision detection and game over mechanics
+- Particle effects system
+- UI score tracking
+
+### Technologies
+
+- Unity 2022.3.0f1
+- C# scripting
+- Physics-based gameplay (Rigidbody)
+- Particle Systems
+- Unity UI System
+
+### Project Structure
+
+```
+unity-game/
+├── Assets/
+│   └── Scripts/
+│       ├── PlayerController.cs
+│       ├── Enemy.cs
+│       ├── EnemySpawner.cs
+│       ├── GameManager.cs
+│       └── PlayerCollisionHandler.cs
+├── ProjectSettings/
+└── Packages/
+```
+
+### Getting Started
+
+1. Open the `unity-game` folder in Unity Hub
+2. Follow the setup instructions in `QUICK_START.md` or `HOW_TO_RUN_THE_GAME.md`
+3. Create a scene and set up GameObjects as documented
+4. Press Play to test the game
+
+### Documentation
+
+- `QUICK_START.md` - Quick setup guide
+- `HOW_TO_RUN_THE_GAME.md` - Detailed gameplay instructions
+- `COMMON_UNITY_MESSAGES.md` - Troubleshooting guide
+
+---
+
 ## Tools & Technologies
 
 - Python 3.x
-
 - OS Module
-
 - Pillow (for image processing)
-
+- Unity 2022.3.0f1
+- C# (.NET Framework)
 - Designed for Game Production Pipelines
 
 ---
