@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prisha Kaushik - Technical Artist & Game Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Prisha Kaushik</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Technical Artist & Game Developer</h1>
+                <p class="hero-subtitle">Bridging Art and Technology in Game Development</p>
+                <p class="hero-description">
+                    Aspiring Technical Artist Intern with expertise in Unity development, C# scripting, 
+                    and production pipeline automation. Passionate about creating efficient tools and 
+                    optimized game assets.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="https://github.com/Prisha-Kaushik" target="_blank" class="btn btn-secondary">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <!-- Unity Game Project -->
+            <div class="project-card featured">
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3 class="project-title">Unity 3D Game with Particle Systems & AI</h3>
+                        <span class="project-badge">Game Development</span>
+                    </div>
+                    <p class="project-description">
+                        A complete Unity 3D game demonstrating technical art skills in C# scripting, 
+                        physics-based gameplay, and visual effects implementation.
+                    </p>
+                    <div class="project-features">
+                        <div class="feature-item">
+                            <strong>Core Features:</strong>
+                            <ul>
+                                <li>Physics-based player controller using Unity Rigidbody</li>
+                                <li>Dynamic enemy AI with intelligent chase and spawn systems</li>
+                                <li>Particle effects system for collision feedback and visual polish</li>
+                                <li>Modular game manager architecture for scalable gameplay</li>
+                                <li>Optimized asset organization following production pipeline standards</li>
+                            </ul>
+                        </div>
+                        <div class="feature-item">
+                            <strong>Technologies:</strong>
+                            <span class="tech-tag">Unity 2022.3</span>
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">Particle Systems</span>
+                            <span class="tech-tag">Rigidbody Physics</span>
+                            <span class="tech-tag">AI Programming</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Prisha-Kaushik/technical-artist-tools/tree/main/unity-game" 
+                           target="_blank" class="btn btn-outline">View on GitHub</a>
+                        <a href="https://github.com/Prisha-Kaushik/technical-artist-tools" 
+                           target="_blank" class="btn btn-outline">Repository</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Artist Tools -->
+            <div class="project-card">
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3 class="project-title">Technical Artist Automation Tools</h3>
+                        <span class="project-badge">Pipeline Tools</span>
+                    </div>
+                    <p class="project-description">
+                        A collection of Python-based automation tools designed for Technical Artists 
+                        to streamline game production workflows and optimize asset management.
+                    </p>
+                    <div class="project-features">
+                        <div class="tool-grid">
+                            <div class="tool-item">
+                                <h4>Asset Batch Renamer</h4>
+                                <p>Automated asset naming with prefix/increment for Unity projects, enforcing naming conventions</p>
+                            </div>
+                            <div class="tool-item">
+                                <h4>Texture Optimizer</h4>
+                                <p>Optimizes textures to game-ready resolutions (512/1024/2048px) preventing oversized assets</p>
+                            </div>
+                            <div class="tool-item">
+                                <h4>Resolution Checker</h4>
+                                <p>Scans and logs image resolutions for optimization audits before engine import</p>
+                            </div>
+                            <div class="tool-item">
+                                <h4>Batch Image Converter</h4>
+                                <p>Standardizes texture formats (PNG/JPG) for engine compatibility</p>
+                            </div>
+                            <div class="tool-item">
+                                <h4>Folder Organizer</h4>
+                                <p>Automatically sorts assets by file type, improving team workflow efficiency</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <strong>Technologies:</strong>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pillow</span>
+                            <span class="tech-tag">OS Module</span>
+                            <span class="tech-tag">Asset Pipeline</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Prisha-Kaushik/technical-artist-tools" 
+                           target="_blank" class="btn btn-outline">View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Projects -->
+            <div class="project-card">
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3 class="project-title">Additional Projects</h3>
+                    </div>
+                    <div class="project-features">
+                        <div class="other-project">
+                            <h4>WebAuthn Passkey System</h4>
+                            <p>Built minimalistic WebAuthn server using Python & JavaScript enabling device-native passkeys with 99.9% phishing resistance</p>
+                        </div>
+                        <div class="other-project">
+                            <h4>AI-Powered Project Evaluator Tool</h4>
+                            <p>Open-source tool used for teaching; secured first place at NatWest Hack4aCause 2025 Hackathon</p>
+                        </div>
+                        <div class="other-project">
+                            <h4>Product Comparison System | Samsung PRISM</h4>
+                            <p>Engineered tool using LLMs for product summarization and comparison; fine-tuned models using LoRA/QLORA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Game Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Unity Engine</span>
+                        <span class="skill-tag">C# Scripting</span>
+                        <span class="skill-tag">Particle Systems</span>
+                        <span class="skill-tag">Physics-based Gameplay</span>
+                        <span class="skill-tag">Game Object Management</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C/C++</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Technical Art & Pipelines</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Asset Optimization</span>
+                        <span class="skill-tag">Pipeline Automation</span>
+                        <span class="skill-tag">Texture Compression</span>
+                        <span class="skill-tag">Batch Processing</span>
+                        <span class="skill-tag">Production Workflows</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Kubernetes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p class="contact-description">
+                    Looking for opportunities in Technical Art and Game Development. 
+                    Let's connect and discuss how I can contribute to your team.
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:prishamacbackup@gmail.com" class="contact-item">
+                        <strong>Email:</strong> prishamacbackup@gmail.com
+                    </a>
+                    <a href="https://github.com/Prisha-Kaushik" target="_blank" class="contact-item">
+                        <strong>GitHub:</strong> github.com/Prisha-Kaushik
+                    </a>
+                    <a href="https://linkedin.com/in/prishakaushik280704" target="_blank" class="contact-item">
+                        <strong>LinkedIn:</strong> linkedin.com/in/prishakaushik280704
+                    </a>
+                    <div class="contact-item">
+                        <strong>Location:</strong> Bangalore, India
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Prisha Kaushik. All rights reserved.</p>
+            <p>Technical Artist & Game Developer Portfolio</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
